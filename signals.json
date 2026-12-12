@@ -1,7 +1,7 @@
 {
   "AAPL": "Buy",
   "ABBV": "Strong Buy",
-  "ADBE": "Wait",
+  "ADBE": "Reduce",
   "ADSK": "Strong Buy",
   "AMD": "Strong Buy",
   "AMGN": "Wait",
@@ -15,7 +15,7 @@
   "LLY": "Strong Buy",
   "META": "Strong Buy",
   "MRK": "Strong Buy",
-  "MRVL": "Strong Buy",
+  "MRVL": "Buy",
   "MSFT": "Strong Buy",
   "MU": "Buy",
   "NOW": "Strong Buy",
@@ -28,5 +28,5 @@
   "QCOM": "Wait",
   "SNOW": "Strong Buy",
   "SOUN": "Wait",
-  "TSM": "Wait"
+  "TSM": "Buy"
 }
