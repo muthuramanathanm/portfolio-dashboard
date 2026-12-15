@@ -1,6 +1,6 @@
 {
   "AAPL": "Buy",
-  "ABBV": "Strong Buy",
+  "ABBV": "Buy",
   "ADBE": "Reduce",
   "ADSK": "Strong Buy",
   "AMD": "Strong Buy",
@@ -27,6 +27,6 @@
   "PLTR": "Strong Buy",
   "QCOM": "Wait",
   "SNOW": "Strong Buy",
-  "SOUN": "Wait",
+  "SOUN": "Buy",
   "TSM": "Buy"
 }
