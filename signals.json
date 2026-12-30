@@ -8,7 +8,7 @@
   "AMZN": "Strong Buy",
   "ARM": "Wait",
   "ASML": "Buy",
-  "AVGO": "Buy",
+  "AVGO": "Strong Buy",
   "CRM": "Strong Buy",
   "CRWD": "Buy",
   "GOOGL": "Buy",
@@ -20,7 +20,7 @@
   "MU": "Buy",
   "NOW": "Buy",
   "NVDA": "Buy",
-  "NVO": "Wait",
+  "NVO": "Reduce",
   "ORCL": "Buy",
   "PANW": "Wait",
   "PFE": "Buy",
@@ -28,5 +28,5 @@
   "QCOM": "Wait",
   "SNOW": "Strong Buy",
   "SOUN": "Wait",
-  "TSM": "Buy"
+  "TSM": "Wait"
 }
