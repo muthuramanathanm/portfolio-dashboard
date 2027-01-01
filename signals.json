@@ -3,7 +3,7 @@
   "ABBV": "Strong Buy",
   "ADBE": "Wait",
   "ADSK": "Strong Buy",
-  "AMD": "Buy",
+  "AMD": "Strong Buy",
   "AMGN": "Wait",
   "AMZN": "Strong Buy",
   "ARM": "Wait",
@@ -14,7 +14,7 @@
   "GOOGL": "Buy",
   "LLY": "Strong Buy",
   "META": "Strong Buy",
-  "MRK": "Strong Buy",
+  "MRK": "Buy",
   "MRVL": "Wait",
   "MSFT": "Strong Buy",
   "MU": "Buy",
@@ -27,6 +27,6 @@
   "PLTR": "Buy",
   "QCOM": "Wait",
   "SNOW": "Strong Buy",
-  "SOUN": "Wait",
-  "TSM": "Wait"
+  "SOUN": "Buy",
+  "TSM": "Buy"
 }
